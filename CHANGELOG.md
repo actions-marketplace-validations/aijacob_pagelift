@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Published on npm as `@aijacob/pagelift` (the plain `pagelift` name belongs to another npm user). Run it with `npx @aijacob/pagelift` and import from `@aijacob/pagelift`; the `pagelift` command is unchanged.
+
 ## 1.1.1 (2026-12-11)
 
 ### Fixed

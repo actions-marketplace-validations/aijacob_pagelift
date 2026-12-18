@@ -73,12 +73,12 @@ Then ask: *"Why isn't https://example.com/offer converting?"* or *"Audit dist/in
 No install, no dependencies for the static audit. Node 18 or newer.
 
 ```bash
-npx github:aijacob/pagelift https://example.com/offer
-npx github:aijacob/pagelift dist/index.html --min-score 80
-npx github:aijacob/pagelift https://example.com/lp --ad "Free robotics class for kids 8-14 in Dubai"
-npx github:aijacob/pagelift --sitemap https://example.com/sitemap.xml --limit 30
-npx github:aijacob/pagelift https://example.com/lp --report audit.html
-cat page.html | npx github:aijacob/pagelift -
+npx @aijacob/pagelift https://example.com/offer
+npx @aijacob/pagelift dist/index.html --min-score 80
+npx @aijacob/pagelift https://example.com/lp --ad "Free robotics class for kids 8-14 in Dubai"
+npx @aijacob/pagelift --sitemap https://example.com/sitemap.xml --limit 30
+npx @aijacob/pagelift https://example.com/lp --report audit.html
+cat page.html | npx @aijacob/pagelift -
 ```
 
 | Option | What it does |
@@ -199,11 +199,11 @@ Start at 100. Each finding subtracts: high 8, medium 4, low 2, info 0. Grades: *
 ## Programmatic use
 
 ```bash
-npm i github:aijacob/pagelift
+npm i @aijacob/pagelift
 ```
 
 ```js
-import { audit, auditTarget, urlsFromSitemap, compare } from 'pagelift';
+import { audit, auditTarget, urlsFromSitemap, compare } from '@aijacob/pagelift';
 
 const report = audit(html, { url: 'https://example.com', ad: 'Free trial for teams' });
 console.log(report.score, report.grade, report.findings.map((f) => `${f.id}: ${f.fix}`));
